@@ -1,5 +1,14 @@
 # AI ATC Dashboard
 
+## What you need
+
+There is no public version of this app. To run it, you need [Node.js](https://nodejs.org) and a [Firebase](https://firebase.google.com) project of your own, with Authentication (email and password) and Firestore, because the accounts and all data are stored there.
+
+1. Copy `.env.example` to `.env`, and fill in the values of your web app from the Firebase console, under **Project settings**.
+2. Run `npm ci`, and then `npm run dev`.
+
+`npm run generate` makes the files for a web host of your choice, in `.output/public`.
+
 ## License
 
 Anyone may use, change and share this project free of charge, at home or at work. **Nobody may sell it** or charge money for it, including paid hosting or support: [MIT License with the Commons Clause](LICENSE).
